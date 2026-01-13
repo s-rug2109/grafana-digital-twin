@@ -1,0 +1,9 @@
+{
+  "name": "grafana-twinmaker-proxy",
+  "version": "1.0.0",
+  "description": "Grafana proxy for existing TwinMaker workspace",
+  "main": "grafana-proxy.js",
+  "dependencies": {
+    "@aws-sdk/client-iottwinmaker": "^3.400.0"
+  }
+}

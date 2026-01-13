@@ -1,0 +1,26 @@
+{
+  "name": "twinmaker-panel",
+  "version": "1.0.0",
+  "description": "Grafana Panel Plugin for AWS TwinMaker Digital Twin Visualization",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@grafana/data": "^9.0.0",
+    "@grafana/ui": "^9.0.0",
+    "@types/react": "^17.0.0",
+    "@types/three": "^0.150.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "ts-loader": "^9.0.0"
+  },
+  "dependencies": {
+    "three": "^0.150.0",
+    "three-stdlib": "^2.21.0",
+    "@aws-sdk/client-iottwinmaker": "^3.400.0",
+    "react": "^17.0.0"
+  }
+}

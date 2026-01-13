@@ -1,0 +1,28 @@
+{
+  "type": "panel",
+  "name": "TwinMaker Digital Twin",
+  "id": "twinmaker-panel",
+  "info": {
+    "description": "3D Digital Twin visualization using AWS TwinMaker",
+    "author": {
+      "name": "Digital Twin Team"
+    },
+    "keywords": ["panel", "3d", "twinmaker", "iot", "digital twin"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/your-org/twinmaker-panel"
+      }
+    ],
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2024-01-01"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=9.0.0"
+  }
+}
